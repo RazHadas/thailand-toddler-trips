@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#163b32">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <title>Chiang Mai with a Toddler</title>
+  <style>
+    :root{--ink:#163b32;--green:#266b58;--mint:#dff4e8;--cream:#fffaf0;--orange:#f58b52;--blue:#dceef4;--muted:#60736c;--line:#d9e5df;--shadow:0 12px 35px #163b3215}
+    *{box-sizing:border-box} html{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none} body{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:var(--cream);color:var(--ink);font-size:16px;line-height:1.55} @supports (overflow:clip){html,body{overflow-x:clip}}
+    button,a{font:inherit;touch-action:manipulation}.app{width:100%;max-width:760px;margin:auto;min-height:100vh;padding-bottom:92px;overflow-x:hidden;isolation:isolate}.app *{min-width:0}.hero{padding:28px 20px 24px;background:linear-gradient(145deg,#17483b,#2b735e);color:white;border-radius:0 0 30px 30px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:180px;height:180px;border:32px solid #ffffff12;border-radius:50%;inset-inline-end:-70px;top:-70px}.eyebrow{font-size:.8rem;letter-spacing:.08em;opacity:.8}.hero h1{font-size:2rem;line-height:1.15;margin:.35rem 0}.hero p{margin:0;opacity:.9}.flight{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin-top:20px;padding:14px;background:#ffffff15;border:1px solid #ffffff25;border-radius:18px}.flight strong{display:block;font-size:1.2rem}.flight small{opacity:.8}.plane{font-size:1.3rem}
+    .section{padding:20px;min-width:0}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:-10px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center;box-shadow:var(--shadow);min-width:0}.stat b{display:block;font-size:1.15rem}.stat span{font-size:.78rem;color:var(--muted)}
+    h2{font-size:1.35rem;margin:8px 0 14px}.notice{background:#fff3dc;border-inline-start:5px solid var(--orange);padding:14px;border-radius:14px;margin-bottom:16px}.notice b{display:block}.days{display:flex;gap:8px;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:2px 0 12px;scrollbar-width:none;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;touch-action:manipulation}.days::-webkit-scrollbar{display:none}.daybtn{border:1px solid var(--line);background:white;color:var(--ink);border-radius:14px;padding:9px 13px;min-width:73px;flex:0 0 auto;scroll-snap-align:start;cursor:pointer}.daybtn.active{background:var(--ink);color:white;border-color:var(--ink)}.daybtn small{display:block;font-size:.72rem;opacity:.75}
+    .card{display:none;background:white;border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--shadow);min-width:0}.card.active{display:block}.cardhead{display:flex;justify-content:space-between;gap:12px;align-items:start}.card h3{margin:0;font-size:1.35rem}.tag{background:var(--mint);color:var(--green);border-radius:999px;padding:5px 9px;font-size:.76rem;white-space:nowrap;flex:0 0 auto}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}.fact{background:#f5f9f7;padding:10px;border-radius:12px;font-size:.83rem;min-width:0}.fact b{display:block;font-size:.74rem;color:var(--muted)}.timeline{margin:16px 0}.stop{position:relative;padding:0 0 18px;padding-inline-start:24px;border-inline-start:2px solid var(--line);min-width:0}.stop:last-child{padding-bottom:0;border-color:transparent}.stop:before{content:"";position:absolute;width:10px;height:10px;border:3px solid white;background:var(--orange);border-radius:50%;inset-inline-start:-7px;top:4px;box-shadow:0 0 0 2px var(--orange)}.stop time{font-weight:800;direction:ltr;display:inline-block}.stop strong{margin-inline-start:9px}.stop p{margin:3px 0;color:var(--muted);overflow-wrap:anywhere}
+    .baby{background:var(--blue);border-radius:16px;padding:14px;margin:16px 0}.baby h4{margin:0 0 8px}.baby ul{margin:0;padding-inline-start:20px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.action{display:block;text-align:center;text-decoration:none;border-radius:13px;padding:11px;background:var(--ink);color:white;font-weight:700}.action.secondary{background:white;color:var(--ink);border:1px solid var(--line)}
+    .transport{background:#f0eafe;border-inline-start:5px solid #7457b7;border-radius:15px;padding:13px 14px;margin:14px 0}.transport b{display:block}.transport span{color:#51446e}
+    .meals{margin:18px 0}.meals h4{margin:0 0 9px;font-size:1.05rem}.meal{border:1px solid var(--line);border-radius:16px;padding:13px;margin:9px 0;background:#fffdf8}.mealhead{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:8px}.mealhead b{font-size:.95rem}.mealnote{font-size:.78rem;color:var(--muted)}.venue{display:block;text-decoration:none;color:var(--ink);padding:11px 12px;border-radius:11px;background:#f5f9f7;margin-top:7px;border:1px solid transparent;min-width:0}.venue:active{border-color:var(--green);background:var(--mint)}.venue strong{display:block}.venue small{color:var(--muted)}.venue .score{color:#a85c24;font-weight:800}.venueorder{display:inline-block;border-radius:999px;padding:2px 7px;background:var(--mint);color:var(--green);font-size:.7rem;font-weight:800;margin-bottom:4px}.venue:nth-of-type(n+3) .venueorder{background:#fff0d7;color:#9a5a0a}.mealwarn{background:#fff3dc;border-color:#f3d7a2}.research{font-size:.74rem;color:var(--muted);margin-top:9px}
+    .destinations{margin:18px 0}.destinations h4{margin:0 0 9px}.destination{border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;background:#f8fbf9}.destination h5{margin:0 0 5px;font-size:1rem}.destination p{margin:0 0 10px;color:var(--muted)}.destination .arrive{display:inline-block;background:var(--mint);color:var(--green);border-radius:999px;padding:3px 8px;font-size:.78rem;font-weight:700;margin-bottom:7px}.mapbtn{display:block;text-align:center;text-decoration:none;border-radius:12px;padding:10px;background:var(--green);color:white;font-weight:800}
+    .ratinglegend{background:white;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0 0 14px;font-size:.82rem;color:var(--muted)}.ratinglegend b{color:var(--ink)}.ratings{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.rating{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:13px;padding:9px;background:#fbfdfc;font-size:.82rem}.rating .dot{width:13px;height:13px;border-radius:50%;flex:0 0 auto}.rating.green .dot{background:#26a269}.rating.orange .dot{background:#f39c3d}.rating.red .dot{background:#d84b4b}.rating b{display:block;font-size:.76rem}.rating span{color:var(--muted)}
+    .routepick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:15px 0 4px}.routepick button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:13px;padding:10px 8px;font-weight:800;cursor:pointer}.routepick button.active{background:var(--green);color:#fff;border-color:var(--green)}.route{display:none;min-width:0}.route.active{display:block}.alternative{background:#fff8e8;border:1px solid #f0d8a6;border-radius:17px;padding:14px;margin:12px 0;min-width:0}.alternative h4{margin:0 0 7px}.alternative p{margin:5px 0;color:#5d5340}.alternative .mini{font-size:.83rem;color:#705f38}.alternative ul{margin:9px 0;padding-inline-start:20px}.alternative .mapbtn{margin-top:10px}.cardhead>div,.destination,.venue{min-width:0}.card h3,.alternative h4,.destination h5,.venue strong,.venue small{overflow-wrap:anywhere}
+    .tripgroups{margin-bottom:14px}.tripgroup-title{font-size:.86rem;color:var(--muted);font-weight:800;margin:14px 0 5px}.quickstops{margin-top:22px;border-top:1px solid var(--line);padding-top:20px}.quickstops h3{margin:0 0 5px;font-size:1.18rem}.quickstops>p{margin:0 0 12px;color:var(--muted)}.quickgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.quick{background:white;border:1px solid var(--line);border-radius:17px;padding:13px;box-shadow:var(--shadow);min-width:0}.quick h4{font-size:1.02rem;margin:8px 0 6px;overflow-wrap:anywhere}.quick p{margin:0;color:var(--muted);font-size:.87rem}.quickmeta{font-size:.78rem;color:var(--green);font-weight:700;margin:10px 0}.quick .mapbtn{font-size:.86rem;padding:9px}
+    .attractions{display:grid;gap:14px}.sectiontitle{margin-top:28px}.attraction{background:white;border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow)}.attractiontop{display:flex;justify-content:space-between;align-items:start;gap:10px}.attraction h3{margin:0;font-size:1.15rem}.fit{border-radius:999px;padding:5px 9px;font-size:.75rem;font-weight:800;white-space:nowrap}.fit.green{background:#dff4e8;color:#176246}.fit.orange{background:#fff0d7;color:#9a5a0a}.attractionfacts{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.attractionfacts span{background:#f3f7f5;border-radius:999px;padding:4px 8px;font-size:.78rem;color:var(--muted)}.attraction p{margin:8px 0;color:var(--muted)}.attraction ul{margin:8px 0;padding-inline-start:20px}.attraction .mapbtn{margin-top:12px}
+    .checklist{background:white;border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow)}.check{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #edf2ef}.check:last-child{border:0}.check input{width:21px;height:21px;accent-color:var(--green)}.check.done span{text-decoration:line-through;color:#8b9994}
+    .safety{display:grid;gap:10px}.safe{background:white;border:1px solid var(--line);border-radius:16px;padding:14px}.safe b{display:block}.safe small{color:var(--muted)}
+    .aftertrip{margin-top:24px;padding:16px;border:1px solid #cfe2d8;background:#eff8f2;border-radius:18px}.aftertrip h3{margin:0 0 5px;font-size:1.05rem}.aftertrip p{color:var(--muted);font-size:.88rem;margin:0 0 12px}.archive-panel{background:white;border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow)}.archive-badge{display:inline-block;background:var(--mint);color:var(--green);font-size:.78rem;font-weight:800;border-radius:999px;padding:5px 10px;margin-bottom:10px}.archive-panel h2{margin:0 0 8px}.archive-panel p{color:var(--muted)}.archive-meta{background:#f5f9f7;border-radius:14px;padding:13px;margin:16px 0}.archive-meta b{display:block}.archive-nav{display:none!important}body.trip-archived [data-trip-only]{display:none!important}body.trip-archived .archive-nav{display:block!important}body.trip-archived nav .navinner{grid-template-columns:repeat(2,minmax(0,1fr))}
+    nav{position:fixed;bottom:0;right:0;left:0;width:100%;max-width:100%;overflow:hidden;background:#ffffffec;backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:10;padding-bottom:env(safe-area-inset-bottom)}nav .navinner{width:min(760px,100%);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}nav button{border:0;background:transparent;padding:11px 3px;color:var(--muted);cursor:pointer;font-size:.84rem;min-width:0;overflow-wrap:anywhere;white-space:normal}nav button.active{color:var(--green);font-weight:800}.view{display:none;min-width:0;max-width:100%}.view.active{display:block}.emoji{font-size:1.2rem;display:block}.fine{font-size:.8rem;color:var(--muted);margin-top:12px}@media(max-width:430px){.hero h1{font-size:1.75rem}.hero{padding-inline:16px}.section{padding:16px}.facts{grid-template-columns:1fr 1fr}.facts .fact:last-child{grid-column:1/-1}.card{padding:14px;border-radius:18px}.cardhead{gap:8px}.card h3{font-size:1.22rem}.tag{font-size:.7rem;padding:4px 7px}.actions{grid-template-columns:1fr}.summary{gap:6px}.stat{padding:10px 5px}.quickgrid{grid-template-columns:1fr}.quick{padding:14px}nav button{font-size:.68rem;padding:9px 2px}.emoji{font-size:1.08rem}.meal{padding:11px}.destination{padding:12px}}
+  </style>
+</head>
+<body>
+<main class="app">
+  <section class="hero">
+    <div class="eyebrow">OUR FAMILY HOLIDAY</div>
+    <h1>Chiang Mai, at a Small Pace 🌿</h1>
+    <p>6 days in Chiang Mai · with a toddler</p>
+    <div class="flight"><div><small>Landing</small><strong>Day 1</strong></div><div class="plane">✈︎</div><div><small>Takeoff</small><strong>Day 6</strong></div></div>
+  </section>
+
+  <div id="plan" class="view active" data-trip-only>
+    <section class="section">
+      <div class="summary"><div class="stat"><b>09:30</b><span>Leave on most days</span></div><div class="stat"><b>≤60 min</b><span>Longest drive</span></div><div class="stat"><b>13:30</b><span>Preferred rest time</span></div></div>
+      <h2>Daily Plan</h2>
+      <div class="notice"><b>The guiding principle</b>One main attraction a day, food close to the route, and back for a rest before the toddler gets overtired.</div>
+      <div class="days" id="days"></div>
+      <div id="cards"></div>
+    </section>
+  </div>
+
+  <div id="packing" class="view" data-trip-only><section class="section"><h2>What to Take Every Morning</h2><div class="checklist" id="checks"></div><p class="fine">Your ticks are saved on this device. You can reset them every morning with the button at the bottom of the list.</p><button type="button" class="action secondary" id="reset">Reset list</button><section class="aftertrip"><h3>Once You're Back Home</h3><p>The trip will stay saved on this device but drop out of the regular navigation. You can restore it any time.</p><button type="button" class="action" id="archiveTrip">Move to archive</button></section></section></div>
+  <div id="safety" class="view" data-trip-only><section class="section"><h2>Toddler-Proofing</h2><div class="safety">
+    <div class="safe"><b>🛒 Stroller or carrier?</b><small>A stroller works at the hotel, One Nimman and, for part of it, the botanical garden. For the waterfalls, Ob Khan and Doi Suthep, use a carrier.</small></div>
+    <div class="safe"><b>💧 Water and rocks</b><small>Don't go into natural pools with her. Stick to dry paths and keep away from wet rocks.</small></div>
+    <div class="safe"><b>😴 Nap time</b><small>The goal is to be back at the hotel around 13:30–15:00. On the Mae Rim day, it may end up as a car nap.</small></div>
+    <div class="safe"><b>🌤️ Weather</b><small>In December, mornings in the mountains can be cool. Bring a thin long-sleeved layer, a hat and sunscreen.</small></div>
+    <div class="safe"><b>🚗 Getting around without a car</b><small>Grab works for rides in the city and to the airport. For all the nature days, book a driver in advance who stays with you; don't count on Grab for the ride back. Request a car seat ahead of time, but check on the spot that it fits and is installed securely.</small></div>
+    <div class="safe"><b>🧸 The going-out rule</b><small>If she slept badly or isn't feeling well, skip the second stop, not the rest.</small></div>
+  </div></section></div>
+
+  <div id="daytrips" class="view"><section class="section">
+    <h2>Day trips from home</h2>
+    <div class="notice"><b>We leave from home in our own car</b>Easy routes that suit toddlers. On the longer trips, nap time happens in the car.</div>
+    <div class="ratinglegend"><b>How to read the ratings</b><br>Appeal: 🟢 Highly recommended · 🟠 Nice · 🔴 Only if it's exactly your style<br>Distance: 🟢 up to 30 min · 🟠 31–50 min · 🔴 over 50 min</div>
+    <div id="tripdays" class="tripgroups">
+      <p class="tripgroup-title">Easy morning · up to about 55 minutes</p>
+      <div class="days">
+      <button type="button" class="daybtn active" data-tripbtn="0" data-slug="cha-am-forest-beach"><small>Option 1</small>Forest & beach</button>
+      <button type="button" class="daybtn" data-tripbtn="3" data-slug="huai-sai-learning-center"><small>Option 4</small>Nature & farming</button>
+      <button type="button" class="daybtn" data-tripbtn="5" data-slug="sirindhorn-park-palace"><small>Option 6</small>Mangroves & palace</button>
+      <button type="button" class="daybtn" data-tripbtn="6" data-slug="khao-nang-phanthurat"><small>Option 7</small>Cliffs & legend</button>
+      </div>
+      <p class="tripgroup-title">Special day · 55–80 minutes</p>
+      <div class="days">
+        <button type="button" class="daybtn" data-tripbtn="1" data-slug="laem-phak-bia-mangroves"><small>Option 2</small>Salt fields & mangroves</button>
+        <button type="button" class="daybtn" data-tripbtn="2" data-slug="chang-hua-man-farm"><small>Option 3</small>Farm & train</button>
+        <button type="button" class="daybtn" data-tripbtn="4" data-slug="wfft-wildlife-rescue"><small>Option 5</small>Wildlife rescue</button>
+      </div>
+      <p class="tripgroup-title">Verified water day · resort with activities</p>
+      <div class="days"><button type="button" class="daybtn" data-tripbtn="8" data-slug="kaeng-krachan"><small>Option 8</small>Kaeng Krachan</button></div>
+    </div>
+    <article class="card active" data-tripcard="0" data-slug="cha-am-forest-beach" data-attraction="orange" data-distance="orange">
+      <div class="cardhead"><div><h3>Forest and beach in Cha-am</h3><span class="fine">First day trip · works any pleasant morning</span></div><span class="tag">Easy and shaded</span></div>
+      <div class="facts"><div class="fact"><b>Drive</b>40–50 min</div><div class="fact"><b>Gear</b>Stroller + change of clothes</div><div class="fact"><b>Back home</b>13:30–14:00</div></div>
+      <div class="transport"><b>🚙 Getting there</b><span>By private car. Park inside Cha-am Forest Park, drive on to the beach, and finish with lunch before heading home.</span></div>
+      <div class="timeline">
+        <div class="stop"><time>08:30</time><strong>Leave home</strong><p>We head out before the heat, with water and a small snack for the road.</p></div>
+        <div class="stop"><time>09:20</time><strong>Cha-am Forest Park</strong><p>An easy 45–60 minute stroll along the forest paths, a stop by the small ponds, and some bird-spotting. No need to finish a full trail.</p></div>
+        <div class="stop"><time>10:40</time><strong>Cha-am Beach</strong><p>We stop at the quieter northern end, let her walk in the sand and play by the water, without counting on a long swim.</p></div>
+        <div class="stop"><time>11:45</time><strong>Early lunch</strong><p>Family Restaurant & Bar is the top pick: Thai and Western menu, easy access, and good feedback from families.</p></div>
+        <div class="stop"><time>12:45</time><strong>Head home</strong><p>She can nap in the car on the way; we're back around 13:30.</p></div>
+      </div>
+      <section class="destinations"><h4>📍 Today's stops</h4>
+        <div class="destination"><span class="arrive">Arrive 09:20</span><h5>Cha-am Forest Park</h5><p>Park near the visitor center. Stick to the flat, shaded area, stop for photos and a small picnic, and get back to the car before it heats up.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Cha-am%20Forest%20Park">Navigate to this stop</a></div>
+        <div class="destination"><span class="arrive">Arrive 10:40</span><h5>Cha-am Beach</h5><p>Aim for the promenade, not a random point on the beach. Pick a shaded parking spot and keep away from the banana boats and horses.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Cha-am%20Beach%20North">Navigate to this stop</a></div>
+        <div class="destination"><span class="arrive">Arrive 11:45</span><h5>Family Restaurant & Bar</h5><p>An early lunch before the rush. You can ask for plain white rice and a non-spicy dish for the toddler.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Family%20Restaurant%20%26%20Bar%20Cha-am">Navigate to the restaurant</a></div>
+      </section>
+      <section class="meals"><h4>🍽️ Where to eat</h4><div class="meal"><div class="mealhead"><b>Lunch · 11:45</b><span class="mealnote">Cha-am</span></div>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Family%20Restaurant%20%26%20Bar%20Cha-am"><strong>Family Restaurant & Bar · Open in maps</strong><small><span class="score">4.5★ · about 350 Google ratings</span><br>Family restaurant with Thai food, seafood, and Western dishes.</small></a>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Aroy%20Restaurant%20Cha-am"><strong>Aroy Restaurant · Alternative</strong><small><span class="score">4.3★ · about 956 Google reviews</span><br>A more casual local option, close to the beach with a wide Thai menu.</small></a>
+      </div></section>
+      <div class="baby"><h4>👶 What matters with a toddler</h4><ul><li>The stroller works in the park, but bring a backup carrier in case the path is wet.</li><li>At the beach, stay in an area with no horse or boat activity.</li><li>Bring mosquito repellent, a hat, sunscreen, and a change of clothes.</li><li>If she's tired after the park, skip the beach and go straight to lunch.</li></ul></div>
+    </article>
+
+    <article class="card" data-tripcard="1" data-slug="laem-phak-bia-mangroves" data-attraction="green" data-distance="red">
+      <div class="cardhead"><div><h3>Mangroves and salt fields in Laem Phak Bia</h3><span class="fine">An unusual eco trip · best on a weekday</span></div><span class="tag">Most special</span></div>
+      <div class="facts"><div class="fact"><b>Drive</b>About 1 h 20 min</div><div class="fact"><b>Gear</b>Light stroller + carrier</div><div class="fact"><b>Back home</b>14:30–15:00</div></div>
+      <div class="transport"><b>🚙 Getting there</b><span>By private car. This is the farthest option on the list, so we leave at 08:00. Before setting out, call the center to confirm the train schedule and visiting hours that day: 032-770-755.</span></div>
+      <div class="timeline">
+        <div class="stop"><time>08:00</time><strong>Leave home</strong><p>Breakfast at home; water and a familiar snack for the toddler in the car.</p></div>
+        <div class="stop"><time>09:20</time><strong>Laem Phak Bia Project</strong><p>A short explanatory train ride, then part of the mangrove trail. Look for crabs, birds, and mudskippers; no need to finish the whole 850 meters.</p></div>
+        <div class="stop"><time>11:15</time><strong>Ban Laem salt fields</strong><p>Just a 15–20 minute scenery stop, at a safe spot by the roadside. We don't enter the work areas or go near the salt ponds.</p></div>
+        <div class="stop"><time>11:50</time><strong>Lunch near the coast</strong><p>Krua Khao Tha Cafe is the main choice; if it's closed, head to Kiang Kluen Halal Seafood.</p></div>
+        <div class="stop"><time>13:00</time><strong>Head home</strong><p>Nap in the car. If she's tired after the mangroves, skip the salt fields.</p></div>
+      </div>
+      <section class="destinations"><h4>📍 Today's stops</h4>
+        <div class="destination"><span class="arrive">Arrive 09:20</span><h5>Laem Phak Bia Environmental Research Project</h5><p>Navigate to the project center, not the general area name. On site there's a free train between research stations and a mangrove trail about 850 meters long.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Laem%20Phak%20Bia%20Environmental%20Research%20and%20Development%20Project">Navigate to the center</a></div>
+        <div class="destination"><span class="arrive">Arrive 11:15</span><h5>Ban Laem Salt Fields</h5><p>A quick photo stop with a view of the salt fields. Stay only at a safe parking spot and keep the toddler in your arms or in a carrier.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Ban%20Laem%20Salt%20Fields%20Phetchaburi">Navigate to the salt fields</a></div>
+        <div class="destination"><span class="arrive">Arrive 11:50</span><h5>Krua Khao Tha Cafe</h5><p>A local restaurant-café by the river mouth. Order rice, vegetables, or fish with no spice for the toddler, and check carefully for bones.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Krua%20Khao%20Tha%20Cafe%20Laem%20Phak%20Bia">Navigate to the restaurant</a></div>
+      </section>
+      <section class="meals"><h4>🍽️ Where to eat</h4><div class="meal"><div class="mealhead"><b>Lunch · 11:50</b><span class="mealnote">Laem Phak Bia</span></div>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Krua%20Khao%20Tha%20Cafe%20Laem%20Phak%20Bia"><strong>Krua Khao Tha Cafe · Open in maps</strong><small>A local spot by the water, ranked first in the area on Restaurant Guru in November 2026.</small></a>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Kiang%20Kluen%20Halal%20Seafood%20Laem%20Phak%20Bia"><strong>Kiang Kluen Halal Seafood · Alternative</strong><small>Seafood and Thai food; a good option if the first place is closed or crowded.</small></a>
+      </div></section>
+      <div class="baby"><h4>👶 What matters with a toddler</h4><ul><li>The trail is mostly flat, but a carrier is better if the stroller gets stuck on the joints or if it's hot.</li><li>There's no safety railing everywhere, so stay close and don't let her run on the walkway.</li><li>Bring mosquito repellent, a hat, water, and a sun cover for the stroller.</li><li>It's a long day; the planned nap is in the car.</li></ul></div>
+    </article>
+
+    <article class="card" data-tripcard="2" data-slug="chang-hua-man-farm" data-attraction="green" data-distance="red">
+      <div class="cardhead"><div><h3>Chang Hua Man – farm, train, and wind turbines</h3><span class="fine">A real working farm · not an amusement park</span></div><span class="tag">Creative and calm</span></div>
+      <div class="facts"><div class="fact"><b>Drive</b>About 1 h 10 min</div><div class="fact"><b>Gear</b>Stroller + hat</div><div class="fact"><b>Back home</b>14:00–14:30</div></div>
+      <div class="transport"><b>🚙 Getting there</b><span>By private car. The farm is big and open to the sun, so we drive straight there and catch an early train. The on-site train saves a long walk in the heat.</span></div>
+      <div class="timeline">
+        <div class="stop"><time>08:15</time><strong>Leave home</strong><p>The goal is to arrive before the open areas heat up.</p></div>
+        <div class="stop"><time>09:25</time><strong>The Chang Hua Man train</strong><p>A loop through test fields, wind turbines, growing areas, and cattle pens. Get off only at the stops that interest you.</p></div>
+        <div class="stop"><time>11:15</time><strong>Farm shop and café</strong><p>A short break near the entrance; check which produce and dairy products are available that day.</p></div>
+        <div class="stop"><time>11:45</time><strong>Lunch</strong><p>Nong Suea Kitchen is right near the project and convenient without stretching the day.</p></div>
+        <div class="stop"><time>12:45</time><strong>Head home</strong><p>Back in time for a car nap and a quiet rest of the day at home.</p></div>
+      </div>
+      <section class="destinations"><h4>📍 Today's stops</h4>
+        <div class="destination"><span class="arrive">Arrive 09:25</span><h5>Chang Hua Man Royal Initiative Project</h5><p>Navigate to the main entrance, register, and ask right away when the next train leaves. The project is open to visitors and shows active farming across a large area.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Chang%20Hua%20Man%20Royal%20Initiative%20Project">Navigate to the farm</a></div>
+        <div class="destination"><span class="arrive">Arrive 11:15</span><h5>Chang Hua Man Coffee</h5><p>A short stop for coffee, restrooms, and shopping at the project shop. Don't count on a full meal for the toddler here.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Chang%20Hua%20Man%20Coffee">Navigate to the café</a></div>
+        <div class="destination"><span class="arrive">Arrive 11:45</span><h5>Nong Suea Kitchen Welfare Shop</h5><p>A local restaurant near the project. Ask ahead for a non-spicy dish and plain white rice.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Nong%20Suea%20Kitchen%20Welfare%20Shop%20Khao%20Kra%20Puk">Navigate to the restaurant</a></div>
+      </section>
+      <section class="meals"><h4>🍽️ Where to eat</h4><div class="meal"><div class="mealhead"><b>Lunch · 11:45</b><span class="mealnote">Khao Kra Puk</span></div>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Nong%20Suea%20Kitchen%20Welfare%20Shop%20Khao%20Kra%20Puk"><strong>Nong Suea Kitchen · Open in maps</strong><small>The closest and simplest choice after the farm.</small></a>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Chang%20Hua%20Man%20Restaurant"><strong>Chang Hua Man Restaurant · Alternative</strong><small>If the restaurant inside the project is open that day, it's the most convenient option, with no need to move the car.</small></a>
+      </div></section>
+      <div class="baby"><h4>👶 What matters with a toddler</h4><ul><li>This is an active farming area, not a playground; don't let her get close to machinery, fences, or animals on her own.</li><li>Board the train with the toddler on your lap and keep a close eye on her.</li><li>There's almost no shade between stops, so a hat, water, and sunscreen are a must.</li><li>If you miss a train and the wait is long, just do the shop, the entrance area, and lunch.</li></ul></div>
+    </article>
+
+    <article class="card" data-tripcard="3" data-slug="huai-sai-learning-center" data-attraction="orange" data-distance="orange">
+      <div class="cardhead"><div><h3>Huai Sai – forest, farming, and local coffee</h3><span class="fine">A quiet learning center near Cha-am · call ahead</span></div><span class="tag">Short and flexible</span></div>
+      <div class="facts"><div class="fact"><b>Drive</b>45–55 min</div><div class="fact"><b>Gear</b>Stroller + carrier</div><div class="fact"><b>Back home</b>13:30–14:00</div></div>
+      <div class="transport"><b>🚙 Getting there</b><span>By private car via the bypass road. The day before, call 032-593-252–3 and ask which visitor areas are open to a family without a group, and what you can see on your own.</span></div>
+      <div class="timeline">
+        <div class="stop"><time>08:30</time><strong>Leave home</strong><p>A fairly easy drive, without going through central Cha-am.</p></div>
+        <div class="stop"><time>09:20</time><strong>Huai Sai Royal Development Study Centre</strong><p>A 60–75 minute visit to the open demonstration areas: forest restoration, water, and sustainable farming. Pick just one accessible, shaded section.</p></div>
+        <div class="stop"><time>10:40</time><strong>Huay Sai Coffee Bar</strong><p>An air-conditioned or shaded break, a drink, and a snack. They also sell local products from the community and the project.</p></div>
+        <div class="stop"><time>11:30</time><strong>Early lunch</strong><p>Eat at the center's restaurant if it's open; otherwise continue to Miss T Cafe & Restaurant.</p></div>
+        <div class="stop"><time>12:30</time><strong>Head home</strong><p>We're back around 13:30. If the center visit isn't available, don't make the drive just for this; pick a different trip.</p></div>
+      </div>
+      <section class="destinations"><h4>📍 Today's stops</h4>
+        <div class="destination"><span class="arrive">Arrive 09:20</span><h5>Huai Sai Royal Development Study Centre</h5><p>Navigate to the official entrance on the bypass road. This is a research and learning center, so arrange the visit ahead and don't assume every area is open.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Huai%20Sai%20Royal%20Development%20Study%20Centre">Navigate to the center</a></div>
+        <div class="destination"><span class="arrive">Arrive 10:40</span><h5>Huay Sai Coffee Bar</h5><p>A community café at the center's entrance, with shade, drinks, and local products.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Huay%20Sai%20Coffee%20Bar%20Cha-am">Navigate to the café</a></div>
+        <div class="destination"><span class="arrive">Arrive 11:30</span><h5>Huai Sai Centre Restaurant</h5><p>A simple, inexpensive restaurant in the visitor area. If it isn't open, use the alternative listed below.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Huai%20Sai%20Royal%20Development%20Study%20Centre%20Restaurant">Navigate to the restaurant</a></div>
+      </section>
+      <section class="meals"><h4>🍽️ Where to eat</h4><div class="meal"><div class="mealhead"><b>Lunch · 11:30</b><span class="mealnote">Huai Sai / Cha-am</span></div>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Huai%20Sai%20Royal%20Development%20Study%20Centre%20Restaurant"><strong>Huai Sai center restaurant · Open in maps</strong><small>The most convenient option: local food at a reasonable price, with no extra drive.</small></a>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Miss%20T%20Cafe%20and%20Restaurant%20Cha-am"><strong>Miss T Cafe & Restaurant · Alternative</strong><small>A café and restaurant in the Cha-am area, a good fit if the center's restaurant isn't operating.</small></a>
+      </div></section>
+      <div class="baby"><h4>👶 What matters with a toddler</h4><ul><li>Ask the staff for a short, shaded, accessible route; don't head onto an unmarked trail.</li><li>A stroller is fine in the visitor area; a carrier is better on dirt paths.</li><li>Don't touch plants, tools, or animals without the staff's okay.</li><li>This is a "conditional" trip: if you can't confirm the visit ahead of time, pick another option in the app.</li></ul></div>
+    </article>
+
+    <article class="card" data-tripcard="4" data-slug="wfft-wildlife-rescue" data-attraction="green" data-distance="red">
+      <div class="cardhead"><div><h3>WFFT – Wildlife Rescue Center</h3><span class="fine">Ethical, hands-off tour · advance booking required</span></div><span class="tag">Most impressive</span></div>
+      <div class="facts"><div class="fact"><b>Drive</b>50–60 min</div><div class="fact"><b>Gear</b>Light stroller + carrier</div><div class="fact"><b>Back home</b>14:00–14:30</div></div>
+      <div class="transport"><b>🚙 Getting there</b><span>By private car, arriving at 09:30. Book ahead on the WFFT website for the half-day tour that starts at 10:00; group size is limited and days fill up.</span></div>
+      <div class="timeline">
+        <div class="stop"><time>08:30</time><strong>Leave home</strong><p>Allow a full hour for the drive and getting organized.</p></div>
+        <div class="stop"><time>09:30</time><strong>Arrive at I Love Phants Lodge</strong><p>Check-in, restrooms and a small snack before the tour starts.</p></div>
+        <div class="stop"><time>10:00</time><strong>Guided tour of the rescue center</strong><p>See elephants, monkeys, bears and other animals from a safe distance and hear their rescue stories. No petting, riding or close-up photos.</p></div>
+        <div class="stop"><time>12:00</time><strong>Lunch overlooking the elephant area</strong><p>Thai buffet included in the price; vegetarian and vegan options are available too.</p></div>
+        <div class="stop"><time>13:00</time><strong>Head home</strong><p>We finish after the half day and skip the full tour, so we don't overload the toddler.</p></div>
+      </div>
+      <section class="destinations"><h4>📍 Today's stops</h4>
+        <div class="destination"><span class="arrive">Arrive 09:30</span><h5>WFFT / I Love Phants Lodge</h5><p>This is the official meeting point for the tour. Don't head to a random gate of the animal area.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=I%20Love%20Phants%20Lodge%20WFFT">Exact navigation to the meeting point</a></div>
+      </section>
+      <section class="meals"><h4>🍽️ Where to eat</h4><div class="meal"><div class="mealhead"><b>Lunch · 12:00</b><span class="mealnote">Included in the tour</span></div><div>Thai buffet at the center. No need to add a restaurant on the way; bring a familiar backup meal for the toddler in case the dishes don't suit her.</div></div></section>
+      <div class="baby"><h4>👶 Good to know with a toddler</h4><ul><li>Choose the half day only; the full tour ends at 15:30 and is too long for her age.</li><li>The first part involves walking — a carrier is the safe backup if the stroller isn't comfortable.</li><li>Don't feed or touch the animals; keep your distance and follow the guide.</li><li>Published half-day price: 1,100 baht per adult and 700 baht per child; check directly whether a toddler is charged.</li></ul></div>
+    </article>
+
+    <article class="card" data-tripcard="5" data-slug="sirindhorn-park-palace" data-attraction="green" data-distance="orange">
+      <div class="cardhead"><div><h3>Sirindhorn Park and Mrigadayavan Palace</h3><span class="fine">Mangroves, green energy and a wooden palace by the sea</span></div><span class="tag">Varied and easy</span></div>
+      <div class="facts"><div class="fact"><b>Drive</b>35–45 min</div><div class="fact"><b>Gear</b>Stroller + carrier</div><div class="fact"><b>Back home</b>14:00–14:30</div></div>
+      <div class="transport"><b>🚙 Getting there</b><span>By private car. The two sites are next to each other within the Rama VI Camp area. The palace is usually open Friday–Sunday, so on other days do just the park and add an early lunch.</span></div>
+      <div class="timeline">
+        <div class="stop"><time>08:30</time><strong>Leave home</strong><p>Leave early so we can walk the boardwalk before the heat.</p></div>
+        <div class="stop"><time>09:15</time><strong>Sirindhorn International Environmental Park</strong><p>Short mangrove boardwalk, bird tower and energy center. Plan 60–75 minutes and don't try to cover everything.</p></div>
+        <div class="stop"><time>10:45</time><strong>Mrigadayavan Palace</strong><p>A relaxed stroll through the gardens and wooden buildings of the summer palace. Check at the entrance which parts are open to strollers.</p></div>
+        <div class="stop"><time>12:00</time><strong>Lunch</strong><p>Family Restaurant & Bar is close, familiar and family-friendly.</p></div>
+        <div class="stop"><time>13:00</time><strong>Head home</strong><p>If the toddler is tired after the park, skip the palace and go straight to eat.</p></div>
+      </div>
+      <section class="destinations"><h4>📍 Today's stops</h4>
+        <div class="destination"><span class="arrive">Arrive 09:15</span><h5>Sirindhorn International Environmental Park</h5><p>Navigate to the main entrance. Start with the mangrove trail and only then decide whether to go into the energy center.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Sirindhorn%20International%20Environmental%20Park">Exact navigation to the park</a></div>
+        <div class="destination"><span class="arrive">Arrive 10:45</span><h5>Mrigadayavan Palace</h5><p>A wooden summer palace from the Rama VI era, with corridors and gardens by the sea. Usually open Friday–Sunday 09:00–17:00.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Mrigadayavan%20Palace">Exact navigation to the palace</a></div>
+        <div class="destination"><span class="arrive">Arrive 12:00</span><h5>Family Restaurant & Bar</h5><p>Family restaurant with Thai and Western dishes; easy to ask for rice and a non-spicy dish.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Family%20Restaurant%20%26%20Bar%20Cha-am">Exact navigation to the restaurant</a></div>
+      </section>
+      <section class="meals"><h4>🍽️ Where to eat</h4><div class="meal"><div class="mealhead"><b>Lunch · 12:00</b><span class="mealnote">Near the park</span></div>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Family%20Restaurant%20%26%20Bar%20Cha-am"><strong>Family Restaurant & Bar · Open in Maps</strong><small><span class="score">4.5 on Tripadvisor · 134 reviews</span><br>The safest and closest option for a family.</small></a>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Pla%20Too%20Restaurant%20Cha-am"><strong>Platoo Restaurant · Alternative</strong><small>Thai food and seafood, about 10 minutes from the park.</small></a>
+      </div></section>
+      <div class="baby"><h4>👶 Good to know with a toddler</h4><ul><li>On the mangrove boardwalk, stay close; not every section has a railing at a height that works for a toddler.</li><li>A stroller works well in the gardens and main areas; a carrier is better for nature trails.</li><li>Dress modestly at the palace and check in advance that it's open on the day of your trip.</li><li>This route is easy to cut short: the park alone is enough for a good morning.</li></ul></div>
+    </article>
+
+    <article class="card" data-tripcard="6" data-slug="khao-nang-phanthurat" data-attraction="orange" data-distance="orange">
+      <div class="cardhead"><div><h3>Khao Nang Phanthurat – Cliffs and a Thai Legend</h3><span class="fine">Small award-winning forest park · short trail only</span></div><span class="tag">For walking lovers</span></div>
+      <div class="facts"><div class="fact"><b>Drive</b>40–50 min</div><div class="fact"><b>Gear</b>Carrier only</div><div class="fact"><b>Back home</b>13:30–14:00</div></div>
+      <div class="transport"><b>🚙 Getting there</b><span>By private car. The last stretch of road can be rough, so drive slowly and make sure the navigation takes you to the main entrance and the visitor center.</span></div>
+      <div class="timeline">
+        <div class="stop"><time>08:30</time><strong>Leave home</strong><p>Arrive before the steps and rock heat up.</p></div>
+        <div class="stop"><time>09:20</time><strong>Visitor center and the short trail</strong><p>Learn about the Phanthurat legend and do only the accessible section or the short climb to the viewpoint, depending on the trail's condition.</p></div>
+        <div class="stop"><time>10:40</time><strong>Coffee and rest in the park</strong><p>A stop in the shade near the visitor center; we don't take the long 3.5 km loop with a toddler.</p></div>
+        <div class="stop"><time>11:30</time><strong>Lunch at Krua Sang Thong</strong><p>A restaurant near the entrance; ask for non-spicy food for the toddler.</p></div>
+        <div class="stop"><time>12:30</time><strong>Head home</strong><p>A relaxed drive back for nap time.</p></div>
+      </div>
+      <section class="destinations"><h4>📍 Today's stops</h4>
+        <div class="destination"><span class="arrive">Arrive 09:20</span><h5>Khao Nang Phanthurat Forest Park Visitor Center</h5><p>This is the right starting point. Ask the staff to point you to the shortest, safest trail that day.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Khao%20Nang%20Phanthurat%20Forest%20Park%20Visitor%20Center">Exact navigation to the visitor center</a></div>
+        <div class="destination"><span class="arrive">Arrive 11:30</span><h5>Krua Sang Thong</h5><p>A local restaurant right next to the park, so there's no need to extend the drive before eating.</p><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Krua%20Sang%20Thong%20Khao%20Nang%20Phanthurat">Exact navigation to the restaurant</a></div>
+      </section>
+      <section class="meals"><h4>🍽️ Where to eat</h4><div class="meal"><div class="mealhead"><b>Lunch · 11:30</b><span class="mealnote">Near the entrance</span></div>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Krua%20Sang%20Thong%20Khao%20Nang%20Phanthurat"><strong>Krua Sang Thong · Open in Maps</strong><small>The closest option, and it's also listed in the park's official info.</small></a>
+        <a class="venue" target="_top" rel="external" href="https://maps.google.com/?q=Family%20Restaurant%20%26%20Bar%20Cha-am"><strong>Family Restaurant & Bar · Alternative</strong><small>A more familiar choice, if you're willing to drive toward the coast before heading home.</small></a>
+      </div></section>
+      <div class="baby"><h4>👶 Good to know with a toddler</h4><ul><li>Carrier only; don't take a stroller up the steps and don't let her walk near the cliff edge.</li><li>The short trail has steps. If it's wet, hot or slippery, stay around the visitor center.</li><li>Skip the long 3.5 km loop.</li><li>This is an orange for attractiveness: it's beautiful, but less suitable for a toddler than the flat options.</li></ul></div>
+    </article>
+
+    <article class="card" data-tripcard="8" data-slug="kaeng-krachan" data-attraction="green" data-distance="red">
+      <div class="cardhead"><div><h3>Kaeng Krachan – A Day of Water, Animals and Kayaking</h3><span class="fine">Replaces the generic rafting: specific resorts with a navigation point and on-site activities</span></div><span class="tag">Full day</span></div>
+      <div class="facts"><div class="fact"><b>Drive</b>1:05–1:20 h</div><div class="fact"><b>Water</b>Pool / kayak</div><div class="fact"><b>Back home</b>15:30–16:30</div></div>
+      <div class="transport"><b>🚙 Getting there</b><span>By private car. Pick one resort and call before leaving to confirm day-visitor entry, kayak hours and a properly sized life jacket. Don't plan rafting with a toddler.</span></div>
+      <div class="timeline">
+        <div class="stop"><time>08:00</time><strong>Leave home</strong><p>This is a full day. Bring breakfast, a change of clothes and towels.</p></div>
+        <div class="stop"><time>09:20</time><strong>Pick one place</strong><p>Start at The Tree Riverside if you want a kayak and a playground, or Alongkorn Farm if water play and animals matter more.</p></div>
+        <div class="stop"><time>10:00</time><strong>A short activity</strong><p>Choose the kids' pool or playground. Kayak only with one adult at a time, and only after the staff explicitly confirm a life jacket in her size.</p></div>
+        <div class="stop"><time>11:45</time><strong>Lunch inside the resort</strong><p>Don't look for a random restaurant near the dam: eat where you chose to spend the day, then time a car nap on the way back.</p></div>
+      </div>
+      <section class="destinations"><h4>📍 Exact stops</h4>
+        <div class="destination"><span class="arrive">Option 1</span><h5>The Tree Riverside Resort</h5><p>A riverside resort with kayaks/rafting, a pool and a playground. The right place if you want the activity close to the rooms and the shade.</p><a class="mapbtn" target="_top" rel="external" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Tree%20Riverside%20Resort%20Kaeng%20Krachan">Navigate to The Tree Riverside</a></div>
+        <div class="destination"><span class="arrive">Option 2</span><h5>Alongkorn Farm & Resort</h5><p>A farm-resort with animals, a little train, pools/water play, kayaks and a pedal boat. Better for a day when the little one is the center of the plan.</p><a class="mapbtn" target="_top" rel="external" href="https://www.google.com/maps/search/?api=1&amp;query=Alongkorn%20Farm%20and%20Resort%20Kaeng%20Krachan">Navigate to Alongkorn Farm</a></div>
+        <div class="destination"><span class="arrive">Option 3</span><h5>Le La Lake Resort & Spa</h5><p>A quieter option by the reservoir with kayaks and SUP on calm water, plus views; fewer games, more peace.</p><a class="mapbtn" target="_top" rel="external" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20La%20Lake%20Resort%20Kaeng%20Krachan">Navigate to Le La Lake</a></div>
+      </section>
+      <section class="meals"><h4>🍽️ Where to eat</h4><div class="meal"><div class="mealhead"><b>Lunch · 13:00</b><span class="mealnote">Kaeng Krachan</span></div>
+        <a class="venue" target="_top" rel="external" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Tree%20Riverside%20Resort%20Kaeng%20Krachan"><strong>The Tree Riverside restaurant · Open in Maps</strong><small>The choice if you picked the kayak/playground there — eat on site, no extra vague navigation point.</small></a>
+        <a class="venue" target="_top" rel="external" href="https://www.google.com/maps/search/?api=1&amp;query=Alongkorn%20Farm%20and%20Resort%20Kaeng%20Krachan"><strong>Alongkorn Farm restaurant · Alternative</strong><small>The choice for a farm and water-play day; confirm day-visitor entry and food in advance.</small></a>
+      </div></section>
+      <div class="baby"><h4>👶 The new safety rule</h4><ul><li>Rafting was removed from the family plan: I couldn't find consistent confirmation that it's suitable for toddlers.</li><li>In a kayak, don't hold her on your lap and don't go out without a snug life jacket; if there's no suitable size, stay at the pool/playground.</li><li>Call the resort before leaving to confirm hours, day entry, kayaks and life jackets — these services can change.</li></ul></div>
+    </article>
+
+    <section class="quickstops"><h3>☕ Short morning: coffee, play and nature</h3><p>Not full-day routes — pick one for a spontaneous morning of one to three hours. Each one has its own navigation link.</p><div class="quickgrid">
+      <article class="quick" data-slug="agro-foresta-cafe"><span class="fit green">🟢 Close</span><h4>Agro Foresta Café</h4><p>A green garden café near Wat Huay Mongkol, with an air-conditioned area, seating among trees and fruit drinks. Great to combine with the temple or as a relaxed destination on its own.</p><div class="quickmeta">🚗 about 15–25 min · 🌿 Café in nature · ⏱️ 1–2 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Agro%20Foresta%20Caf%C3%A9%20Hua%20Hin">Navigate to Agro Foresta</a></article>
+      <article class="quick" data-slug="paradise-garden-coffee"><span class="fit green">🟢 Close</span><h4>Paradise Garden Coffee</h4><p>In the Hua Hin area: a garden, small animals, toys and an air-conditioned area. The simplest option for a day when you want to go out without turning it into a project.</p><div class="quickmeta">🚗 5–10 min · 🧸 Play and animals · ⏱️ 1–2 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Paradise%20Garden%20Coffee%20Shop%20Table%20Tennis%20Hua%20Hin">Navigate to Paradise Garden</a></article>
+      <article class="quick" data-slug="parrotdise-organic-farm-cafe"><span class="fit green">🟢 Close</span><h4>Parrotdise Organic Farm & Café</h4><p>A garden, playground and animals to look at. Especially good for a morning of food plus activity, with close supervision around the animals.</p><div class="quickmeta">🚗 about 20–30 min · 🦜 Animals and garden · ⏱️ 2–3 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Parrotdise%20Organic%20Farm%20Cafe%20Hua%20Hin">Navigate to Parrotdise</a></article>
+      <article class="quick" data-slug="treeoh-curiosity-craft-cafe"><span class="fit green">🟢 Close</span><h4>Treeoh! Curiosity Craft Café</h4><p>A shaded garden, crafts and play. Better suited to free play and coffee than to a long workshop — exactly the pace of a year-and-a-half-old.</p><div class="quickmeta">🚗 about 20–30 min · 🎨 Crafts and play · ⏱️ 1.5–2 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Treeoh%20Curiosity%20Craft%20Cafe%20Hua%20Hin">Navigate to Treeoh</a></article>
+      <article class="quick" data-slug="loch-camp-khao-tao"><span class="fit orange">🟠 Medium</span><h4>Loch Camp – Khao Tao</h4><p>A café facing the reservoir, a garden and a big playground. A good choice when you want nature without a trail; stay close to her by the water.</p><div class="quickmeta">🚗 about 35–45 min · 🌊 Nature and play · ⏱️ 2–3 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Loch%20Camp%20Huahin">Navigate to Loch Camp</a></article>
+      <article class="quick" data-slug="capy-village-hua-hin"><span class="fit orange">🟠 Medium</span><h4>Capy Village Hua Hin</h4><p>A café with capybaras and other animals, a shaded garden and supervised feeding sessions. Coordinate the session time, and don't hold or feed the animals without the staff's guidance.</p><div class="quickmeta">🚗 about 25–35 min · 🦫 Supervised animals · ⏱️ 1.5–2 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Capy%20Village%20Hua%20Hin">Navigate to Capy Village</a></article>
+    </div><div class="research">The cafés are easy to fit in and don't need a booking. Check opening hours and weather updates on Google Maps before heading out.</div></section>
+
+    <section class="quickstops"><h3>🚗 Farms and cafés outside Hua Hin</h3><p>For when you want to go a bit farther. The color here is the distance rating from home: 🟢 up to 30 min · 🟠 31–50 min · 🔴 over 50 min.</p><div class="quickgrid">
+      <article class="quick" data-slug="runnava-pranburi-cafe"><span class="fit orange">🟠 30–40 min</span><h4>RunNava Pranburi Café</h4><p>A Japanese-style café in the Wang Pong area, with a small outdoor playground and toy corners. Good for a light morning when you want both an air-conditioned spot and a few minutes of free play.</p><div class="quickmeta">🎠 Play and toys · ⏱️ 1.5–2 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=RunNava%20Pranburi%20Cafe">Navigate to RunNava</a></article>
+      <article class="quick" data-slug="pranburi-farm-cafe"><span class="fit orange">🟠 35–45 min</span><h4>Pranburi Farm & Café</h4><p>An open farm-café with a flower garden, small animals and a pleasant open space. A better choice for a dry day that isn't too hot; don't expect a big play area.</p><div class="quickmeta">🌼 Farm, flowers and animals · ⏱️ 1.5–2.5 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Pranburi%20Farm%20and%20Cafe">Navigate to Pranburi Farm</a></article>
+      <article class="quick" data-slug="goat-farm-at-pranburi-dam"><span class="fit orange">🟠 45–50 min</span><h4>Goat Farm at Pranburi Dam</h4><p>A small, not-too-touristy farm by the reservoir: goats, sheep and mountain views. It isn't a restaurant, so combine it with a café/meal nearby; don't count on it for a long stay or for restrooms.</p><div class="quickmeta">🐐 Feeding animals and views · ⏱️ 45–75 minutes</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Goat%20Farm%20Pranburi%20Dam">Navigate to the goat farm</a></article>
+      <article class="quick" data-slug="green-hills-coffee-pak-nam-pran"><span class="fit red">🔴 55–65 min</span><h4>Green Hills Coffee, Pak Nam Pran</h4><p>A green café with hill views, animals and a kids' play area. Better as a full destination for a relaxed morning than as a quick stop; pick a table in the shade and bring a carrier as backup.</p><div class="quickmeta">🌳 Nature, animals and play · ⏱️ 2–3 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Green%20Hills%20Coffee%20Pranburi">Navigate to Green Hills</a></article>
+      <article class="quick" data-slug="the-field-farm-garden-tha-yang"><span class="fit red">🔴 60–70 min</span><h4>The Field Farm & Garden, Tha Yang</h4><p>A shaded garden with flamingos, big birds, rabbits, turtles and a playground. The animals aren't the main draw, but the mix of shade, space and play works nicely at her age.</p><div class="quickmeta">🦩 Animals and playground · ⏱️ 2–3 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=The%20Field%20Farm%20and%20Garden%20Tha%20Yang">Navigate to The Field</a></article>
+      <article class="quick" data-slug="the-life-garden-cafe-phetchaburi"><span class="fit red">🔴 75–85 min</span><h4>The Life Garden Café, Phetchaburi</h4><p>The farthest choice but the most “real farm”: rabbits, chicks, fish, egg collecting, a garden and a café with an air-conditioned area. Worth it only if you're doing a full Phetchaburi day, not as a quick stop.</p><div class="quickmeta">🐇 Working farm and play · ⏱️ 2.5–4 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=The%20Life%20Garden%20Cafe%20Phetchaburi">Navigate to The Life Garden</a></article>
+    </div><div class="research">Drive times are estimates from home in normal traffic. On holidays and weekends add a buffer; check opening hours before you leave.</div></section>
+
+    <section class="quickstops waterdays"><h3>💦 Water days: play and slides</h3><p>A separate screen so you can choose by her age: at this age we stick to the toddler pool/splash areas only, with an adult within arm's reach. Big slides are usually height-restricted and not suitable yet.</p><div class="quickgrid">
+      <article class="quick" data-slug="black-mountain-water-park"><span class="fit green">🟢 Best choice</span><h4>Black Mountain Water Park</h4><p>Closest to home: a shallow toddler pool with sprays, alongside a wave pool, a lazy river and slides for bigger kids. Arrive at opening and stay only 2–3 hours.</p><div class="quickmeta">🚗 about 10–15 min · 👶 Toddler pool · 🛝 Slides for bigger kids</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Black%20Mountain%20Water%20Park%20Hua%20Hin">Navigate to Black Mountain</a></article>
+      <article class="quick" data-slug="vana-nava-water-jungle"><span class="fit orange">🟠 Full day</span><h4>Vana Nava Water Jungle</h4><p>The biggest water park in town: Kiddie Cove with fountains and play structures, Vana Wonderland with splash pads, a Lazy River and bigger areas. A toddler stays only in the tiny-tots areas; check height and rules at the gate.</p><div class="quickmeta">🚗 about 25–35 min · 💦 Splash and toddlers · ⏱️ 3–5 hours</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Vana%20Nava%20Water%20Jungle%20Hua%20Hin">Navigate to Vana Nava</a></article>
+      <article class="quick" data-slug="so-sofitel-hua-hin-wet-bubble"><span class="fit orange">🟠 Hotel / day pass</span><h4>SO Sofitel Hua Hin – Wet Bubble</h4><p>A playful water attraction: a wet bubble slide, trampoline and climbing wall inside a pool. Can be fun if you buy a day pass or stay there; check in advance whether access is possible on your day and what suits toddlers.</p><div class="quickmeta">🚗 about 45–55 min · 🫧 Water play · ⏱️ Half day</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=SO%20Sofitel%20Hua%20Hin%20Wet%20Bubble">Navigate to SO Sofitel</a></article>
+      <article class="quick" data-slug="avani-hua-hin-avanikids"><span class="fit orange">🟠 Hotel / day pass</span><h4>Avani+ Hua Hin – AvaniKids</h4><p>A dedicated kids' pool, a beach and open spaces. Not a full slide attraction, but a calmer water day if day entry is available; especially good if you want shade, a meal and a hotel setting.</p><div class="quickmeta">🚗 about 35–45 min · 🏖️ Kids' pool and beach · ⏱️ Half day</div><a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Avani%2B%20Hua%20Hin%20Resort">Navigate to Avani+</a></article>
+    </div><div class="research">Slides and entry rules vary by height, age and weather. Check the rules and whether the attractions are open on the day you go, and don't buy a non-refundable ticket before checking.</div></section>
+  </section></div>
+
+  <div id="attractions" class="view" data-trip-only><section class="section">
+    <h2>Short attractions with a toddler</h2>
+    <div class="notice"><b>No need to build a whole day around them</b>Pick one activity of one to three hours, depending on the weather and her mood. Drive times are from home in normal traffic.</div>
+    <div class="ratinglegend"><b>Toddler-age fit</b><br>🟢 Especially good · 🟠 Good, but only for certain parts or a short visit</div>
+    <div class="attractions">
+      <article class="attraction" data-attraction="green" data-distance="green" data-slug="harborland-bluport">
+        <div class="attractiontop"><div><h3>HarborLand Blúport</h3><span class="fine">Big indoor play area for a hot or rainy day</span></div><span class="fit green">🟢 Especially good</span></div>
+        <div class="attractionfacts"><span>🚗 20–25 min</span><span>⏱️ 1.5–2.5 hours</span><span>🌧️ Air-conditioned</span><span>🛒 No stroller inside</span></div>
+        <p>A play area of about 3,500 sqm on the second floor of Blúport. It's designed for ages 5 months and up and has Little Ville and Toys Land zones that suit toddlers best.</p>
+        <ul><li>Stay in the little-kid zones only and skip the big slides and structures.</li><li>An adult has to stay with her; bring socks for both of you and check whether special grip socks are required.</li><li>Big plus: restrooms, changing, food and A/C all in the same building.</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=HarborLand%20Bluport%20Hua%20Hin">Navigate to HarborLand</a>
+      </article>
+
+      <article class="attraction" data-attraction="green" data-distance="green" data-slug="baan-sillapin-artists-village">
+        <div class="attractiontop"><div><h3>Baan Sillapin Artists Village</h3><span class="fine">Galleries, colors, fish and coffee right near home</span></div><span class="fit green">🟢 Especially good</span></div>
+        <div class="attractionfacts"><span>🚗 5–15 min</span><span>⏱️ 1–1.5 hours</span><span>🎨 Crafts</span><span>🛒 Stroller + carrier</span></div>
+        <p>A lively artists' village in the Hua Hin area with paintings, sculptures, short workshops, a café and a fish pond. Perfect for a morning when you don't want to drive far.</p>
+        <ul><li>At her age, don't count on a full workshop; let her paint for a few minutes under supervision, or just wander among the colors and sculptures.</li><li>Keep beads and small craft supplies away from her mouth.</li><li>Usually closed on Mondays; open Tuesday–Sunday 10:00–17:00.</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Baan%20Sillapin%20Artists%20Village%20Hua%20Hin">Navigate to the Artists Village</a>
+      </article>
+
+      <article class="attraction" data-attraction="green" data-distance="green" data-slug="tree-tale-space">
+        <div class="attractiontop"><div><h3>Tree Tale Space</h3><span class="fine">Café with crafts, a garden and a play area</span></div><span class="fit green">🟢 Especially good</span></div>
+        <div class="attractionfacts"><span>🚗 15–20 min</span><span>⏱️ 1–2 hours</span><span>☕ Coffee and crafts</span><span>🌦️ Indoor and outdoor</span></div>
+        <p>A calmer spot than a play center: an air-conditioned room, a garden, a kids' area, and options like painting and making keychains.</p>
+        <ul><li>Great for a relaxed morning or quality time for one parent with the toddler.</li><li>Choose activities with big pieces only, and keep beads and small decorations away.</li><li>Check on the day which activities are available and whether you need to book.</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Tree%20Tale%20Space%20Hua%20Hin">Navigate to Tree Tale Space</a>
+      </article>
+
+      <article class="attraction" data-attraction="orange" data-distance="green" data-slug="vana-nava-water-jungle">
+        <div class="attractiontop"><div><h3>Vana Nava Water Jungle</h3><span class="fine">Water park — toddler areas only</span></div><span class="fit orange">🟠 Partly suitable</span></div>
+        <div class="attractionfacts"><span>🚗 20–25 min</span><span>⏱️ 2–3 hours</span><span>💦 Swimsuits</span><span>👶 Constant supervision</span></div>
+        <p>Fun on a hot day, but most of the rides aren't suitable for toddlers. Go just for the shallow water and the small areas.</p>
+        <ul><li>One adult stays within arm's reach of her at all times, even in shallow water.</li><li>Arm floaties are no substitute for supervision; use a proper life vest if the park provides one.</li><li>According to the published terms, children up to 110 cm get in free; double-check before you go.</li><li>Leave before she gets tired and don't try to "get a full day out of it".</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Vana%20Nava%20Water%20Jungle%20Hua%20Hin">Navigate to Vana Nava</a>
+      </article>
+
+      <article class="attraction" data-attraction="green" data-distance="green" data-slug="cicada-tamarind-market">
+        <div class="attractiontop"><div><h3>Cicada + Tamarind Market</h3><span class="fine">Art, live shows and an early dinner</span></div><span class="fit green">🟢 Especially good</span></div>
+        <div class="attractionfacts"><span>🚗 20–25 min</span><span>⏱️ 1.5–2 hours</span><span>🌙 Evening</span><span>🛒 Stroller</span></div>
+        <p>Start at Cicada for crafts and music, then walk a few minutes to Tamarind for food. It's a much nicer evening out than the crowded night market in the center.</p>
+        <ul><li>Arrive around 16:30–17:00 and leave before the crowds and tiredness build up.</li><li>Cicada is usually open Friday–Sunday; Tamarind usually Thursday–Sunday.</li><li>Use the stroller and keep it close in the walkways.</li><li>Bring a familiar meal for her and don't rely only on the food stalls.</li></ul>
+        <div class="actions"><a class="action" target="_top" rel="external" href="https://maps.google.com/?q=Cicada%20Market%20Hua%20Hin">Navigate to Cicada</a><a class="action secondary" target="_top" rel="external" href="https://maps.google.com/?q=Tamarind%20Market%20Hua%20Hin">Navigate to Tamarind</a></div>
+      </article>
+
+      <article class="attraction" data-attraction="orange" data-distance="green" data-slug="hua-hin-old-railway-station">
+        <div class="attractiontop"><div><h3>Hua Hin Old Railway Station</h3><span class="fine">A short stop with trains, history and photos</span></div><span class="fit orange">🟠 Good for a short visit</span></div>
+        <div class="attractionfacts"><span>🚗 15–20 min</span><span>⏱️ 30–45 min</span><span>🎟️ Free</span><span>🛒 Stroller</span></div>
+        <p>The red-and-cream wooden building from 1926 and the Royal Waiting Pavilion are preserved as a heritage site next to the new station. Good as a quick stop, not as a half-day attraction.</p>
+        <ul><li>Stay behind the safety line and don't go down onto the tracks.</li><li>Especially nice if she loves watching trains, colors and movement.</li><li>Pair it with breakfast in town or an ice cream, without piling on another destination.</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Hua%20Hin%20Old%20Railway%20Station">Navigate to the Old Station</a>
+      </article>
+    </div>
+
+    <h2 class="sectiontitle">Attractions within an hour of home</h2>
+    <div class="notice"><b>Not only inside Hua Hin</b>The options below are toward Cha-am and Phetchaburi. All work for a two-to-three-hour outing, but drive times can stretch past an hour on weekends or in heavy traffic.</div>
+    <div class="attractions">
+      <article class="attraction" data-attraction="green" data-distance="red" data-slug="1000-sook-food-farm">
+        <div class="attractiontop"><div><h3>1000 Sook Food & Farm</h3><span class="fine">A small farm, a restaurant and Thai sweets</span></div><span class="fit green">🟢 Especially good</span></div>
+        <div class="attractionfacts"><span>🚗 45–55 min</span><span>⏱️ 1.5–2.5 hours</span><span>🐑 Animals</span><span>🍽️ Food on site</span></div>
+        <p>An easy complex right off Phetkasem road with sheep, rabbits, ponies and other animals, plus a restaurant and a shop selling Khanom Mo Kaeng.</p>
+        <ul><li>Focus on the sheep and rabbits and skip the pony rides at her age.</li><li>Feed them only the food you get on site, and wash hands right afterward.</li><li>The farm is small enough not to wear her out; you can eat there and head home.</li><li>As of October 2026 it was rated 4.4 with about 7,662 Google reviews.</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=1000%20Sook%20Food%20and%20Farm%20Cha-am">Navigate to 1000 Sook</a>
+      </article>
+
+      <article class="attraction" data-attraction="orange" data-distance="red" data-slug="camel-republic">
+        <div class="attractiontop"><div><h3>Camel Republic</h3><span class="fine">Animals, Moroccan decor and a Miffy café</span></div><span class="fit orange">🟠 Partly suitable</span></div>
+        <div class="attractionfacts"><span>🚗 45–55 min</span><span>⏱️ 1.5–2 hours</span><span>🐪 Animals</span><span>☕ Café</span></div>
+        <p>A mix of animal park and amusement park. At this age most of the rides aren't suitable, so go just to watch, do supervised feeding and visit the café.</p>
+        <ul><li>No camel or horse rides, and don't hold small animals in her hands.</li><li>Keep your distance from the animals and feed them only as the staff instruct.</li><li>Kids under 100 cm get in free according to published info, but activities and feeding may cost extra.</li><li>Usually closed on Wednesdays; check before you set out.</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Camel%20Republic%20Cha-am">Navigate to Camel Republic</a>
+      </article>
+
+      <article class="attraction" data-attraction="orange" data-distance="red" data-slug="khao-wang">
+        <div class="attractiontop"><div><h3>Khao Wang – Palace and Cable Car</h3><span class="fine">History, views and a cable car ride in Phetchaburi</span></div><span class="fit orange">🟠 Go with care</span></div>
+        <div class="attractionfacts"><span>🚗 55–60 min</span><span>⏱️ 2–3 hours</span><span>🚋 Cable car</span><span>🎒 Carrier</span></div>
+        <p>Take the cable car up to the Phra Nakhon Khiri palace complex, spread over three peaks. The fun part for the toddler is the cable car and the open space; the adults get a palace, a museum and views.</p>
+        <ul><li>Don't walk up with a toddler — take the cable car and carry her in a carrier on the paths.</li><li>There are macaque monkeys: don't hold food, bags or sunglasses in your hands and don't get close to them.</li><li>Stick to the central part and don't try to cover all three peaks.</li><li>Usually open daily 08:30–16:30; bring cash and check the price at the ticket window.</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Phra%20Nakhon%20Khiri%20Cable%20Car">Navigate exactly to the cable car station</a>
+      </article>
+
+      <article class="attraction" data-attraction="orange" data-distance="red" data-slug="ban-puen-palace">
+        <div class="attractiontop"><div><h3>Ban Puen Palace</h3><span class="fine">A surprising European palace in the heart of Phetchaburi</span></div><span class="fit orange">🟠 Good for a short visit</span></div>
+        <div class="attractionfacts"><span>🚗 55–60 min</span><span>⏱️ 45–75 min</span><span>🏛️ Culture</span><span>🛒 Stroller outside</span></div>
+        <p>Phra Ram Ratchaniwet Palace is a German Art Nouveau building from the early 20th century. A short cultural stop, very different from the temples and nature in the area.</p>
+        <ul><li>The stroller works for the gardens; inside the building you may have to leave it and use a carrier.</li><li>Keep the visit short — there isn't much for a toddler beyond the rooms and the garden.</li><li>You can combine it with lunch and Khanom Mo Kaeng dessert in town, without adding another site.</li><li>Sources list slightly different hours; check on the day before making a special trip.</li></ul>
+        <a class="mapbtn" target="_top" rel="external" href="https://maps.google.com/?q=Phra%20Ram%20Ratchaniwet%20Ban%20Puen%20Palace">Navigate to Ban Puen Palace</a>
+      </article>
+    </div>
+  </section></div>
+</main>
+  <div id="archive" class="view"><section class="section"><div class="archive-panel"><span class="archive-badge">Saved in the archive</span><h2>Chiang Mai at a Small Pace 🌿</h2><p>The trip is saved here to make room for everyday life, without losing the itinerary, the navigation links, the food or the toddler notes.</p><div class="archive-meta"><b>6 days in Chiang Mai</b><span>Family trip with a toddler</span></div><button type="button" class="action" id="restoreTrip">Restore trip for navigation</button><p class="fine">Restoring brings back all the screens exactly as they were. Day trips from home stay active even while the trip is archived.</p></div></section></div>
+<nav><div class="navinner"><button type="button" class="active" data-view="plan" data-trip-only><span class="emoji">🗓️</span>Plan</button><button type="button" data-view="daytrips"><span class="emoji">🚗</span>Day trips</button><button type="button" data-view="attractions" data-trip-only><span class="emoji">🎨</span>Attractions</button><button type="button" data-view="packing" data-trip-only><span class="emoji">🎒</span>Day bag</button><button type="button" data-view="safety" data-trip-only><span class="emoji">👶</span>Toddler</button><button type="button" class="archive-nav" data-view="archive"><span class="emoji">🗂️</span>Archive</button></div></nav>
+<script src="app.js" defer></script>
+<script src="../router.js" defer></script>
+</body>
+</html>

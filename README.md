@@ -1,0 +1,89 @@
+# Chiang Mai Family Trip
+
+A small, static, mobile-first trip companion for a six-day family trip to Chiang Mai, plus a reusable Hua Hin day-trip section. The interface is in Hebrew and is designed around travel with a toddler.
+
+## What it includes
+
+- Daily Chiang Mai itinerary, transport notes, exact destination buttons and restaurant options.
+- A per-day toggle between the main itinerary and a more varied alternative.
+- Toddler-specific guidance, packing checklist and practical safety notes.
+- Hua Hin home day trips, cafés/farms and water-play options, grouped by drive time and suitability.
+- A reversible trip archive: after the holiday, the Chiang Mai-specific areas can be hidden while the Hua Hin ideas stay available. The trip can be restored from the archive screen.
+
+## Structure
+
+```text
+dist/
+  index.html   # Picks /he/ or /en/ (saved choice, then browser language)
+  lang.js      # Language redirect for the root page
+  router.js    # Shared: per-item URLs, share buttons, language switch
+  he/          # Hebrew: index.html + app.js
+  en/          # English: same markup and code, translated text
+```
+
+## URLs
+
+Every view, Chiang Mai day and Hua Hin trip/café/attraction has its own link. The part after `#` is the same in both languages, so the language switch keeps you on the same item.
+
+- `/he/#plan`, `/en/#plan/day-3`
+- `/en/#daytrips/wfft-wildlife-rescue` (a day trip)
+- `/he/#daytrips/black-mountain-water-park` (a café or water park)
+- `/en/#attractions/khao-wang`
+
+Each card has a share button that copies its link. Slugs come from the `data-slug` attributes in the HTML.
+
+## Two languages
+
+`he/` and `en/` must stay in sync: same tags, classes, `data-*` attributes and code; only the visible text differs. When you change content, change both files. CSS uses logical properties (`inset-inline-start`, `padding-inline-start`) so the same styles work right-to-left and left-to-right.
+
+The app intentionally has no build system, framework, server, API key or database. It is deployable as static files.
+
+## Run locally
+
+Any static file server will work. For example:
+
+```bash
+cd dist
+python3 -m http.server 4173   # or: npx serve -l 4173
+```
+
+Then open `http://localhost:4173`.
+
+## Editing content
+
+- Update the Chiang Mai daily plan, alternate plans and meal choices in `dist/he/app.js` and `dist/en/app.js`.
+- Update the Hua Hin home trips, cafés, water activities and the app layout in `dist/he/index.html` and `dist/en/index.html`.
+- Each location should keep an explicit Google Maps search link and a short instruction about the arrival point; do not link only to a vague area or lake.
+- Before adding a venue, confirm that it is currently operating, has a distinct Maps destination and is suitable for the stated toddler use case. For restaurants, prioritize both strong rating and meaningful review volume.
+
+## Browser-local state
+
+The app uses `localStorage` only for:
+
+- Packing checklist checks (`cm0`, `cm1`, …).
+- The archive state (`cm-trip-chiangmai-2026-archived`).
+
+This state is local to a browser/device. It is not shared, transmitted or recoverable on another device. Restoring the trip clears only the archive state; it does not delete the trip content or the packing checklist.
+
+## Mobile guardrails
+
+- Page-wide horizontal overflow is disabled. Only day selectors can scroll horizontally.
+- Day-trip selector clicks change cards without triggering forced smooth scrolling.
+- Keep new cards and navigation content constrained to the viewport; test around 390px width before publishing.
+
+## Security and privacy
+
+- No credentials, API keys, tracking scripts, forms or remote data requests are used.
+- Content Security Policy permits only same-origin scripts/styles and Google Maps links opened by the user.
+- Do not add secrets, access tokens, booking references or personal contact data to source files or commits.
+
+## Deployment
+
+The site is plain static files: deploy the `dist/` folder to any static host.
+
+1. Make and test changes locally.
+2. Check JavaScript syntax: `node --check dist/he/app.js dist/en/app.js dist/router.js`.
+3. Review the diff and commit it.
+4. Upload `dist/` to the static host.
+
+The live app is public, so repository changes should be reviewed as if they will be public too.

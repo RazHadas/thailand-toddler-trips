@@ -1,0 +1,20 @@
+# Local and sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Build / preview artefacts
+node_modules/
+*.log
+coverage/
+
+# Raw download dump and old hosting config (contain personal data) - delete manually
+_raw-download/
+.openai/
+_i18n/
+GITHUB_IMPORT.md
