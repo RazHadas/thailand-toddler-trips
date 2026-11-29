@@ -34,11 +34,11 @@ css.textContent=`.langswitch{margin-inline-start:auto;background:#ffffff26;color
 document.head.appendChild(css);
 
 // ---- sections: Hua Hin (default) / Chiang Mai --------------------------
-const HOME={huahin:'daytrips',chiangmai:'plan'};
+const HOME={huahin:'daytrips',away:'trips'};
 function syncSection(){
-  let sec=document.getElementById(activeView())?.dataset.section||'huahin';
-  if(sec==='chiangmai'&&archived())sec='huahin';
-  document.body.dataset.section=sec;
+  const v=activeView();
+  document.body.dataset.section=document.getElementById(v)?.dataset.section||'huahin';
+  document.body.dataset.view=v;
 }
 
 // ---- hash <-> state ---------------------------------------------------
@@ -82,6 +82,8 @@ document.addEventListener('click',e=>{
   syncSection();
   const gs=e.target.closest('[data-go-section]');
   if(gs){const v=HOME[gs.dataset.goSection];go(v);setHash(v);window.scrollTo({top:0,behavior:'auto'});return}
+  const ov=e.target.closest('[data-open-view]');
+  if(ov){const v=ov.dataset.openView;if(go(v))setHash(v);window.scrollTo({top:0,behavior:'auto'});return}
   const nb=e.target.closest('nav button[data-view]');
   if(nb){setHash(nb.dataset.view==='plan'&&!archived()?'plan':nb.dataset.view);return}
   const tb=e.target.closest('[data-tripbtn][data-slug]');

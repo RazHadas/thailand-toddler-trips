@@ -28,30 +28,45 @@
     nav{position:fixed;bottom:0;right:0;left:0;width:100%;max-width:100%;overflow:hidden;background:#ffffffec;backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:10;padding-bottom:env(safe-area-inset-bottom)}nav .navinner{width:min(760px,100%);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}nav button{border:0;background:transparent;padding:11px 3px;color:var(--muted);cursor:pointer;font-size:.84rem;min-width:0;overflow-wrap:anywhere;white-space:normal}nav button.active{color:var(--green);font-weight:800}.view{display:none;min-width:0;max-width:100%}.view.active{display:block}.emoji{font-size:1.2rem;display:block}.fine{font-size:.8rem;color:var(--muted);margin-top:12px}@media(max-width:430px){.hero h1{font-size:1.75rem}.hero{padding-inline:16px}.section{padding:16px}.facts{grid-template-columns:1fr 1fr}.facts .fact:last-child{grid-column:1/-1}.card{padding:14px;border-radius:18px}.cardhead{gap:8px}.card h3{font-size:1.22rem}.tag{font-size:.7rem;padding:4px 7px}.actions{grid-template-columns:1fr}.summary{gap:6px}.stat{padding:10px 5px}.quickgrid{grid-template-columns:1fr}.quick{padding:14px}nav button{font-size:.68rem;padding:9px 2px}.emoji{font-size:1.08rem}.meal{padding:11px}.destination{padding:12px}}
   .sectionswitch{display:flex;align-items:center;gap:8px;margin-bottom:18px;position:relative;z-index:2;flex-wrap:wrap}
 .sectionswitch button{border:1px solid #ffffff55;background:#ffffff1a;color:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:.88rem;font-weight:800;cursor:pointer}
-body[data-section="huahin"] [data-go-section="huahin"],body[data-section="chiangmai"] [data-go-section="chiangmai"]{background:#fff;color:#17483b;border-color:#fff}
-body:not([data-section="chiangmai"]) [data-section="chiangmai"]{display:none!important}
-body[data-section="chiangmai"] [data-section="huahin"]{display:none!important}
+body[data-section="huahin"] [data-go-section="huahin"],body[data-section="away"] [data-go-section="away"]{background:#fff;color:#17483b;border-color:#fff}
+body:not([data-section="away"]) [data-section="away"]{display:none!important}
+body[data-section="away"] [data-section="huahin"]{display:none!important}
 nav .navinner{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+  body:not([data-view="trips"]):not([data-view="archive"]) [data-hero="away"],body[data-view="trips"] [data-hero="chiangmai"],body[data-view="archive"] [data-hero="chiangmai"]{display:none!important}
+.awaytrip h3{margin:0 0 6px;font-size:1.15rem}.awaytrip .action{margin-top:12px}
+.archive-only{display:none!important}body.trip-archived .archive-only{display:inline-block!important}
   </style>
 </head>
 <body data-section="huahin">
 <main class="app">
   <section class="hero">
-    <div class="sectionswitch" aria-label="Choose area"><button type="button" data-go-section="huahin">🏖️ Hua Hin</button><button type="button" data-go-section="chiangmai" data-trip-only>⛰️ Chiang Mai</button></div>
+    <div class="sectionswitch" aria-label="Choose area"><button type="button" data-go-section="huahin">🏖️ Hua Hin</button><button type="button" data-go-section="away">✈️ Trips outside Hua Hin</button></div>
     <div data-section="huahin">
     <div class="eyebrow">Thailand with a toddler</div>
     <h1>Hua Hin and Around 🌊</h1>
     <p>Day trips, family cafés and water play, all a short drive from home in Hua Hin.</p>
     </div>
-    <div data-section="chiangmai">
-    <div class="eyebrow">Separate trip · Chiang Mai</div>
+    <div data-section="away" data-hero="away">
+    <div class="eyebrow">Thailand with a toddler</div>
+    <h1>Trips outside Hua Hin ✈️</h1>
+    <p>Multi-day trips around Thailand, each with its own plan.</p>
+    </div>
+    <div data-section="away" data-hero="chiangmai">
+    <div class="eyebrow">Trips outside Hua Hin · Chiang Mai</div>
     <h1>Chiang Mai, at a Small Pace 🌿</h1>
     <p>6 days in Chiang Mai · with a toddler</p>
     <div class="flight"><div><small>Landing</small><strong>Day 1</strong></div><div class="plane">✈︎</div><div><small>Takeoff</small><strong>Day 6</strong></div></div>
     </div>
   </section>
 
-  <div id="plan" class="view" data-section="chiangmai" data-trip-only>
+  <div id="trips" class="view" data-section="away"><section class="section">
+    <h2>Trips outside Hua Hin</h2>
+    <p class="fine">Each trip here stands on its own: a daily plan, food, transport and a day bag. There is one trip so far.</p>
+    <div class="quickgrid">
+      <article class="quick awaytrip" data-slug="chiang-mai"><h3>⛰️ Chiang Mai</h3><p>6 days at a toddler’s pace: a plan for every day with an alternate day, restaurants, getting around without a car, a day bag and tips.</p><div class="quickmeta">✈️ Flight · 🗓️ 6 days · 🚕 Grab</div><button type="button" class="action" data-open-view="plan" data-trip-only>Open the trip plan</button><button type="button" class="action secondary archive-only" data-open-view="archive">🗂️ Trip archived · restore</button></article>
+    </div>
+  </section></div>
+  <div id="plan" class="view" data-section="away" data-trip-only>
     <section class="section">
       <div class="summary"><div class="stat"><b>09:30</b><span>Leave on most days</span></div><div class="stat"><b>≤60 min</b><span>Longest drive</span></div><div class="stat"><b>13:30</b><span>Preferred rest time</span></div></div>
       <h2>Chiang Mai · Daily Plan</h2>
@@ -61,8 +76,8 @@ nav .navinner{grid-template-columns:none!important;grid-auto-flow:column;grid-au
     </section>
   </div>
 
-  <div id="packing" class="view" data-section="chiangmai" data-trip-only><section class="section"><h2>What to Take Every Morning</h2><div class="checklist" id="checks"></div><p class="fine">Your ticks are saved on this device. You can reset them every morning with the button at the bottom of the list.</p><button type="button" class="action secondary" id="reset">Reset list</button><section class="aftertrip"><h3>Once You're Back Home</h3><p>The trip will stay saved on this device but drop out of the regular navigation. You can restore it any time.</p><button type="button" class="action" id="archiveTrip">Move to archive</button></section></section></div>
-  <div id="safety" class="view" data-section="chiangmai" data-trip-only><section class="section"><h2>Toddler-Proofing</h2><div class="safety">
+  <div id="packing" class="view" data-section="away" data-trip-only><section class="section"><h2>What to Take Every Morning</h2><div class="checklist" id="checks"></div><p class="fine">Your ticks are saved on this device. You can reset them every morning with the button at the bottom of the list.</p><button type="button" class="action secondary" id="reset">Reset list</button><section class="aftertrip"><h3>Once You're Back Home</h3><p>The trip will stay saved on this device but drop out of the regular navigation. You can restore it any time.</p><button type="button" class="action" id="archiveTrip">Move to archive</button></section></section></div>
+  <div id="safety" class="view" data-section="away" data-trip-only><section class="section"><h2>Toddler-Proofing</h2><div class="safety">
     <div class="safe"><b>🛒 Stroller or carrier?</b><small>A stroller works at the hotel, One Nimman and, for part of it, the botanical garden. For the waterfalls, Ob Khan and Doi Suthep, use a carrier.</small></div>
     <div class="safe"><b>💧 Water and rocks</b><small>Don't go into natural pools with her. Stick to dry paths and keep away from wet rocks.</small></div>
     <div class="safe"><b>😴 Nap time</b><small>The goal is to be back at the hotel around 13:30–15:00. On the Mae Rim day, it may end up as a car nap.</small></div>
@@ -386,8 +401,8 @@ nav .navinner{grid-template-columns:none!important;grid-auto-flow:column;grid-au
     </div>
   </section></div>
 </main>
-  <div id="archive" class="view" data-section="huahin"><section class="section"><div class="archive-panel"><span class="archive-badge">Saved in the archive</span><h2>Chiang Mai at a Small Pace 🌿</h2><p>The trip is saved here to make room for everyday life, without losing the itinerary, the navigation links, the food or the toddler notes.</p><div class="archive-meta"><b>6 days in Chiang Mai</b><span>Family trip with a toddler</span></div><button type="button" class="action" id="restoreTrip">Restore trip for navigation</button><p class="fine">Restoring brings back all the screens exactly as they were. Day trips from home stay active even while the trip is archived.</p></div></section></div>
-<nav><div class="navinner"><button type="button" data-view="plan" data-section="chiangmai" data-trip-only><span class="emoji">🗓️</span>Plan</button><button type="button" class="active" data-view="daytrips" data-section="huahin"><span class="emoji">🚗</span>Day trips</button><button type="button" data-view="attractions" data-section="huahin"><span class="emoji">🎨</span>Attractions</button><button type="button" data-view="packing" data-section="chiangmai" data-trip-only><span class="emoji">🎒</span>Day bag</button><button type="button" data-view="safety" data-section="chiangmai" data-trip-only><span class="emoji">👶</span>Toddler</button><button type="button" class="archive-nav" data-view="archive" data-section="huahin"><span class="emoji">🗂️</span>Archive</button></div></nav>
+  <div id="archive" class="view" data-section="away"><section class="section"><div class="archive-panel"><span class="archive-badge">Saved in the archive</span><h2>Chiang Mai at a Small Pace 🌿</h2><p>The trip is saved here to make room for everyday life, without losing the itinerary, the navigation links, the food or the toddler notes.</p><div class="archive-meta"><b>6 days in Chiang Mai</b><span>Family trip with a toddler</span></div><button type="button" class="action" id="restoreTrip">Restore trip for navigation</button><p class="fine">Restoring brings back all the screens exactly as they were. Day trips from home stay active even while the trip is archived.</p></div></section></div>
+<nav><div class="navinner"><button type="button" data-view="trips" data-section="away"><span class="emoji">🧭</span>Trips</button><button type="button" data-view="plan" data-section="away" data-trip-only><span class="emoji">🗓️</span>Plan</button><button type="button" class="active" data-view="daytrips" data-section="huahin"><span class="emoji">🚗</span>Day trips</button><button type="button" data-view="attractions" data-section="huahin"><span class="emoji">🎨</span>Attractions</button><button type="button" data-view="packing" data-section="away" data-trip-only><span class="emoji">🎒</span>Day bag</button><button type="button" data-view="safety" data-section="away" data-trip-only><span class="emoji">👶</span>Toddler</button><button type="button" class="archive-nav" data-view="archive" data-section="away"><span class="emoji">🗂️</span>Archive</button></div></nav>
 <script src="app.js" defer></script>
 <script src="../router.js" defer></script>
 </body>

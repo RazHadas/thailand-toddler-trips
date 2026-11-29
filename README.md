@@ -5,11 +5,11 @@ A small, static, mobile-first family guide for Thailand with a toddler, in Hebre
 ## Sections
 
 - **Hua Hin** (the default): day trips (`#daytrips`) and short outings (`#attractions`), grouped by drive time and toddler suitability.
-- **Chiang Mai**: daily plan with transport notes, restaurants and an alternate plan per day (`#plan`), day-bag checklist (`#packing`) and toddler tips (`#safety`).
+- **Trips outside Hua Hin** (`#trips`, currently Chiang Mai only). Chiang Mai: daily plan with transport notes, restaurants and an alternate plan per day (`#plan`), day-bag checklist (`#packing`) and toddler tips (`#safety`).
 
-The switch at the top of the page changes section, and the bottom bar shows only that section's tabs. Each view and nav button is tagged with `data-section="huahin"` or `data-section="chiangmai"` in the HTML.
+The switch at the top of the page changes section, and the bottom bar shows only that section's tabs. Each view and nav button is tagged with `data-section="huahin"` or `data-section="away"` in the HTML.
 
-A reversible archive hides the Chiang Mai section after the trip; Hua Hin stays. The trip can be restored from the archive screen.
+A reversible archive hides the Chiang Mai plan after the trip; its card in the trips list then offers a restore. The trip can be restored from the archive screen.
 
 ## Structure
 
