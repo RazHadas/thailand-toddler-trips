@@ -21,17 +21,25 @@ const sw=document.createElement('a');
 sw.className='langswitch';sw.textContent=T.other;sw.setAttribute('aria-label',T.switchLabel);
 sw.lang=T.otherLang;sw.hreflang=T.otherLang;
 sw.addEventListener('click',()=>{try{localStorage.setItem('trip-lang',T.otherLang)}catch(_){}});
-hero?.appendChild(sw);
+(hero?.querySelector('.sectionswitch')||hero)?.appendChild(sw);
 const updateSwitch=()=>{sw.href=`../${T.otherLang}/${location.hash}`};
 try{localStorage.setItem('trip-lang',LANG)}catch(_){}
 
 const css=document.createElement('style');
-css.textContent=`.langswitch{position:absolute;top:14px;inset-inline-end:14px;z-index:2;background:#ffffff26;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:700;text-decoration:none}
+css.textContent=`.langswitch{margin-inline-start:auto;background:#ffffff26;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:700;text-decoration:none}
 .sharebtn{display:inline-flex;align-items:center;gap:4px;margin-top:10px;border:1px solid var(--line);background:#fff;color:var(--green,#17483b);border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
 .sharebtn.done{background:var(--mint,#e3f3ea)}
 .routed{outline:3px solid #f2b866;outline-offset:2px;transition:outline-color 1.2s}
 [data-slug],[data-card]{scroll-margin-top:16px}`;
 document.head.appendChild(css);
+
+// ---- sections: Hua Hin (default) / Chiang Mai --------------------------
+const HOME={huahin:'daytrips',chiangmai:'plan'};
+function syncSection(){
+  let sec=document.getElementById(activeView())?.dataset.section||'huahin';
+  if(sec==='chiangmai'&&archived())sec='huahin';
+  document.body.dataset.section=sec;
+}
 
 // ---- hash <-> state ---------------------------------------------------
 function setHash(h){
@@ -51,6 +59,7 @@ function go(hash){
   applying=true;
   try{
     viewBtn(view).click();
+    syncSection();
     if(!slug)return true;
     let target=null;
     if(view==='plan'){
@@ -70,6 +79,9 @@ function go(hash){
 // Clicks handled by app.js first (they bubble up to document), then we record the URL.
 document.addEventListener('click',e=>{
   if(applying)return;
+  syncSection();
+  const gs=e.target.closest('[data-go-section]');
+  if(gs){const v=HOME[gs.dataset.goSection];go(v);setHash(v);window.scrollTo({top:0,behavior:'auto'});return}
   const nb=e.target.closest('nav button[data-view]');
   if(nb){setHash(nb.dataset.view==='plan'&&!archived()?'plan':nb.dataset.view);return}
   const tb=e.target.closest('[data-tripbtn][data-slug]');
@@ -106,5 +118,6 @@ document.addEventListener('click',async e=>{
 
 // ---- initial route ---------------------------------------------------------
 if(location.hash&&!go(location.hash.slice(1)))setHash(activeView());
+syncSection();
 updateSwitch();
 })();

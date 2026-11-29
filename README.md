@@ -1,14 +1,15 @@
-# Chiang Mai Family Trip
+# Thailand with a Toddler
 
-A small, static, mobile-first trip companion for a six-day family trip to Chiang Mai, plus a reusable Hua Hin day-trip section. The interface is in Hebrew and is designed around travel with a toddler.
+A small, static, mobile-first family guide for Thailand with a toddler, in Hebrew and English. The main focus is **Hua Hin**: day trips from home, family cafés and farms, water play and short outings. A separate **Chiang Mai** section holds a six-day trip plan.
 
-## What it includes
+## Sections
 
-- Daily Chiang Mai itinerary, transport notes, exact destination buttons and restaurant options.
-- A per-day toggle between the main itinerary and a more varied alternative.
-- Toddler-specific guidance, packing checklist and practical safety notes.
-- Hua Hin home day trips, cafés/farms and water-play options, grouped by drive time and suitability.
-- A reversible trip archive: after the holiday, the Chiang Mai-specific areas can be hidden while the Hua Hin ideas stay available. The trip can be restored from the archive screen.
+- **Hua Hin** (the default): day trips (`#daytrips`) and short outings (`#attractions`), grouped by drive time and toddler suitability.
+- **Chiang Mai**: daily plan with transport notes, restaurants and an alternate plan per day (`#plan`), day-bag checklist (`#packing`) and toddler tips (`#safety`).
+
+The switch at the top of the page changes section, and the bottom bar shows only that section's tabs. Each view and nav button is tagged with `data-section="huahin"` or `data-section="chiangmai"` in the HTML.
+
+A reversible archive hides the Chiang Mai section after the trip; Hua Hin stays. The trip can be restored from the archive screen.
 
 ## Structure
 
