@@ -1,6 +1,6 @@
 # Thailand with a Toddler
 
-A small, static, mobile-first family guide for Thailand with a toddler, in Hebrew and English. The main focus is **Hua Hin**: day trips from home, family cafés and farms, water play and short outings. A separate **Chiang Mai** section holds a six-day trip plan.
+A small, static, mobile-first family guide for Thailand with a toddler, in Hebrew and English. The main focus is **Hua Hin**: day trips from home, family cafés and farms, water play and short outings. A separate **Chiang Mai** section holds a six-day, nature-first trip plan (Mae Sa and Mon Jam, Huai Tueng Thao, Royal Park, Doi Suthep and Doi Pui).
 
 ## Sections
 
@@ -54,7 +54,7 @@ Then open `http://localhost:4173`.
 
 - Update the Chiang Mai daily plan, alternate plans and meal choices in `dist/he/app.js` and `dist/en/app.js`.
 - Update the Hua Hin home trips, cafés, water activities and the app layout in `dist/he/index.html` and `dist/en/index.html`.
-- Each location should keep an explicit Google Maps search link and a short instruction about the arrival point; do not link only to a vague area or lake.
+- Each Chiang Mai stop and restaurant carries its own Google Maps target as the last item of its array: an exact place name + area (opened through the Google Maps URLs format `maps/search/?api=1&query=`), or a direct `maps.app.goo.gl` place link when one is known. Do not use GPS coordinates unless there is no other way, and do not link only to a vague area or lake. Each stop also needs a short instruction about the arrival point and what to do there.
 - Before adding a venue, confirm that it is currently operating, has a distinct Maps destination and is suitable for the stated toddler use case. For restaurants, prioritize both strong rating and meaningful review volume.
 
 ## Browser-local state
