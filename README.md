@@ -1,6 +1,6 @@
 # Thailand with a Toddler
 
-A small, static, mobile-first family guide for Thailand with a toddler, in Hebrew and English. The main focus is **Hua Hin**: day trips from home, family cafés and farms, water play and short outings. A separate **Chiang Mai** section holds a six-day, nature-first trip plan (Mon Jam: alpacas, oranges and the Flower Castle; strawberry picking and Mae Sa Waterfall in Mae Rim, Royal Park and Ginger Farm, Doi Suthep and Doi Pui).
+A small, static, mobile-first family guide for Thailand with a toddler, in Hebrew and English. The main focus is **Hua Hin**: day trips from home, family cafés and farms, water play and short outings. A separate **Chiang Mai** section holds a six-day, nature-first trip plan (Mon Jam: alpacas, oranges and the Flower Castle; a flat day of sand, kids’ cars and a garden lunch, Royal Park and Ginger Farm, Doi Suthep and Doi Pui).
 
 ## Sections
 
