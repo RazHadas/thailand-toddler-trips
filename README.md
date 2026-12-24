@@ -6,6 +6,7 @@ A small, static, mobile-first family guide for Thailand with a toddler, in Hebre
 
 - **Hua Hin** (the default): day trips (`#daytrips`) and short outings (`#attractions`), grouped by drive time and toddler suitability.
 - **Trips outside Hua Hin** (`#trips`, currently Chiang Mai only). Chiang Mai: daily plan with transport notes, restaurants and an alternate plan per day (`#plan`), day-bag checklist (`#packing`) and toddler tips (`#safety`).
+- **Hiking trails** (`he/trails/`, `en/trails/`): 30 walking/trail routes around Hua Hin, the coast south, Khao Sam Roi Yot, Cha-am and Kaeng Krachan, each with distance, gain, trailhead coordinates, the story of the place (geography, wildlife, legends) and a toddler/dad-solo/full-day tag. Nine routes have a downloadable GPX in `dist/trails/gpx/`; the page draws them as a local inline SVG (no map tiles, keeping the same-origin CSP).
 
 The switch at the top of the page changes section, and the bottom bar shows only that section's tabs. Each view and nav button is tagged with `data-section="huahin"` or `data-section="away"` in the HTML.
 
@@ -18,8 +19,9 @@ dist/
   index.html   # Picks /he/ or /en/ (saved choice, then browser language)
   lang.js      # Language redirect for the root page
   router.js    # Shared: per-item URLs, share buttons, language switch
-  he/          # Hebrew: index.html + app.js
+  he/          # Hebrew: index.html + app.js, trails/ = hiking trails page
   en/          # English: same markup and code, translated text
+  trails/gpx/  # downloadable GPX files linked from the trails pages
 ```
 
 ## URLs
