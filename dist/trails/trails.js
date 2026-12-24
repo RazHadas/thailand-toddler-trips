@@ -37,6 +37,7 @@
       h.style.display = any ? '' : 'none';
     });
     if (count) count.textContent = count.dataset.template.replace('{n}', visible);
+    document.dispatchEvent(new Event('trails-filtered'));
   }
 
   function resort() {
